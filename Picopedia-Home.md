@@ -6,35 +6,35 @@ At present there are no restrictions on editing, so please add your stuff in the
 
 Here's some quick links:
 
-Software snippets
-C/C++
-MicroPython
-Assembly
-Ada
+**Software snippets**
+* C/C++
+* MicroPython
+* Assembly
+* Ada
 
-Software for hardware in C/C++
-Displays
-WiFi
-LoRa
-None of the above
-
-
-Software for hardware in MicroPython
-Displays
-WiFi
-LoRa
-None of the above
+**Software for hardware in C/C++**
+* Displays
+* WiFi
+* LoRa
+* None of the above
 
 
-Off the shelf hardware
-Displays
-Audio
-Keyboard
-Prototyping
-Gaming
-Other size boards
+**Software for hardware in MicroPython**
+* Displays
+* WiFi
+* LoRa
+* None of the above
 
 
-Blogs of merit
+**Off the shelf hardware**
+* Displays
+* Audio
+* Keyboard
+* Prototyping
+* Gaming
+* Other size boards
 
-Anything else
+
+**Blogs of merit**
+
+**Anything else**
